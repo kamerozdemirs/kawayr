@@ -1,0 +1,4 @@
+product,family,material,area_mm2,method,loaded_cores,ampacity_a,resistance_20_ohm_km,reactance_ohm_km,max_temp_c,k,max_system_voltage_v,source
+DEMO-A,NYY,copper,2.5,demo,2,20,7.5,0.08,70,115,230,SYNTHETIC TEST DATA NOT FOR INSTALLATION
+DEMO-B,NYY,copper,4,demo,2,32,4.7,0.08,70,115,230,SYNTHETIC TEST DATA NOT FOR INSTALLATION
+DEMO-C,NYY,copper,6,demo,2,40,3.2,0.08,70,115,230,SYNTHETIC TEST DATA NOT FOR INSTALLATION

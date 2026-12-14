@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "kawayr"
+version = "0.2.0"
+description = "Educational cable voltage drop and preliminary cross-section estimates"
+readme = "README.md"
+maintainers = [{name = "kamerozdemirs"}]
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+[project.scripts]
+kawayr = "kawayr.__main__:main"
+kawayr-design = "kawayr.design:main"
+[tool.setuptools.packages.find]
+include = ["kawayr*"]
